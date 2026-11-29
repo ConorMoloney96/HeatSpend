@@ -64,31 +64,95 @@ def parse_prices(provider, html):
     return prices
 
 
+def fetch(url):
+    request = Request(url, headers={"User-Agent": "HeatSpend public price checker/1.0"})
+    with urlopen(request, timeout=20) as response:
+        return response.read().decode("utf-8", errors="replace")
+
+
+def store_api(site, path):
+    """Read WooCommerce's public Store API, the same catalogue data a shop page shows."""
+    return json.loads(fetch(site.rstrip("/") + "/wp-json/wc/store/v1/" + path))
+
+
+def litres_in(text):
+    match = re.fullmatch(r"\s*(\d[\d,]*)\s*(?:L|lts?|ltrs?|litres?|liters?)\.?\s*", text, re.I)
+    return int(match[1].replace(",", "")) if match else None
+
+
+def store_price(product):
+    prices = product["prices"]
+    return int(prices["price"]) / 10 ** prices["currency_minor_unit"]
+
+
+def buyable(product):
+    return product.get("is_purchasable", True) and product.get("is_in_stock", True)
+
+
+def category_area(category):
+    """Name the towns a county category lists, e.g. "Delivering to Carrick-on-Suir"."""
+    text = re.sub(r"<[^>]+>|\s+", " ", category.get("description", "")).strip()
+    towns = re.fullmatch(r"(?i)delivering to (.+?)\.?", text)
+    if not towns:
+        return f"County {category['name']}"
+    towns = [town.strip() for town in towns[1].split(",") if town.strip()]
+    if len(towns) > 3:
+        return f"Parts of County {category['name']}"
+    named = towns[0] if len(towns) == 1 else ", ".join(towns[:-1]) + " and " + towns[-1]
+    return f"{named}, Co. {category['name']}"
+
+
+def county_listings(site):
+    """Simple products named "<n> Litres", one set per county category (Mr Oil)."""
+    areas = {category["id"]: category_area(category)
+             for category in store_api(site, "products/categories?per_page=100")}
+    listings = {}
+    page = 1
+    while True:
+        products = store_api(site, f"products?per_page=100&page={page}")
+        for product in products:
+            litres = litres_in(product["name"])
+            if litres not in VOLUMES or not buyable(product):
+                continue
+            for category in product.get("categories", []):
+                key = (areas.get(category["id"], f"County {category['name']}"), category.get("link") or site, litres)
+                listings[key] = min(store_price(product), listings.get(key, float("inf")))
+        if len(products) < 100:
+            return listings
+        page += 1
+
+
+def page_listings(provider, area, source):
+    prices = parse_prices(provider, fetch(source))
+    return {(area, source, litres): total for litres, total in prices.items() if litres in VOLUMES}
+
+
+PROVIDERS = [
+    ("Bective Oil", lambda: page_listings("Bective Oil", "Selected towns in Meath", "https://bectiveoil.ie/")),
+    ("Coyle Fuels", lambda: page_listings("Coyle Fuels", "Inishowen and Donegal", "https://coylefuels.com/")),
+    ("Cosyhome Fuels", lambda: page_listings("Cosyhome Fuels", "County Donegal", "https://cosyhomefuels.com/")),
+    ("Dublin Oil", lambda: page_listings("Dublin Oil", "County Dublin", "https://dublinoil.ie/")),
+    ("Duffy Oils", lambda: page_listings("Duffy Oils", "Parts of Louth, Cavan and Monaghan", "https://duffyoils.ie/")),
+    ("KFS Oils", lambda: page_listings("KFS Oils", "County Wexford", "https://www.kfsoils.ie/all-products/")),
+    ("Mr Oil", lambda: county_listings("https://www.mroil.ie/")),
+]
+
+
 def main():
-    providers = [
-        ("Bective Oil", "Selected towns in Meath", "https://bectiveoil.ie/"),
-        ("Coyle Fuels", "Inishowen and Donegal", "https://coylefuels.com/"),
-        ("Cosyhome Fuels", "County Donegal", "https://cosyhomefuels.com/"),
-        ("Dublin Oil", "County Dublin", "https://dublinoil.ie/"),
-        ("Duffy Oils", "Parts of Louth, Cavan and Monaghan", "https://duffyoils.ie/"),
-        ("KFS Oils", "County Wexford", "https://www.kfsoils.ie/all-products/"),
-    ]
     previous = json.loads(OUTPUT.read_text()) if OUTPUT.exists() else []
     rows = []
     successes = 0
-    for provider, area, source in providers:
+    for provider, listings in PROVIDERS:
         try:
-            request = Request(source, headers={"User-Agent": "HeatSpend public price checker/1.0"})
-            with urlopen(request, timeout=20) as response:
-                prices = parse_prices(provider, response.read().decode("utf-8", errors="replace"))
-            available = [litres for litres in VOLUMES if 0.3 <= prices.get(litres, 0) / litres <= 5]
-            if not available:
+            found = {key: total for key, total in listings().items() if 0.3 <= total / key[2] <= 5}
+            if not found:
                 raise ValueError("No supported order size had a plausible price")
             checked = datetime.now(timezone.utc).isoformat(timespec="seconds")
             rows.extend(dict(provider=provider, area=area, source=source, litres=litres,
-                             total=prices[litres], checked=checked) for litres in available)
+                             total=total, checked=checked)
+                        for (area, source, litres), total in sorted(found.items()))
             successes += 1
-            print(f"{provider}: {[(litres, prices[litres]) for litres in available]}")
+            print(f"{provider}: {sorted((area, litres, total) for (area, _, litres), total in found.items())}")
         except Exception as error:
             print(f"{provider}: {error}")
             rows.extend(row for row in previous if row["provider"] == provider)
