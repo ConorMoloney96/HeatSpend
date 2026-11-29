@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare Irish prices for wood briquettes, kiln-dried firewood and peat briquettes by cost per kWh.">
+  <title>Briquette and firewood prices in Ireland | HeatSpend Ireland</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">◈ HeatSpend Ireland</a>
+    <nav aria-label="Main navigation">
+      <a href="heating-oil.html">Heating oil prices</a>
+      <a href="./#compare">Compare heating costs ↗</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Briquette and firewood prices in Ireland</h1>
+    <p>Compare online prices for wood briquettes, kiln-dried firewood and peat briquettes. Packs differ in size and type, so each listing is converted to a price per kg and a fuel cost per kWh.</p>
+    <section class="panel table-wrap" aria-labelledby="fuel-title">
+      <h2 id="fuel-title">Prices from sellers</h2>
+      <label>Fuel
+        <select id="fuel-type">
+          <option value="wood-briquettes" selected>Wood briquettes</option>
+          <option value="kiln-dried-logs">Kiln-dried firewood</option>
+          <option value="peat-briquettes">Peat briquettes</option>
+        </select>
+      </label>
+      <p id="fuel-status" role="status">Loading prices…</p>
+      <table>
+        <thead><tr><th scope="col">Seller</th><th scope="col">Product</th><th scope="col">Pack</th><th scope="col">Price</th><th scope="col">Price per kg</th><th scope="col">Fuel cost per kWh</th><th scope="col">Delivery</th><th scope="col">Last checked (Irish time)</th></tr></thead>
+        <tbody id="fuel-prices"></tbody>
+      </table>
+      <p class="muted">Prices come from public online listings that state the pack weight, sorted by fuel cost per kWh. They exclude delivery charges unless the seller includes them. Cost per kWh uses SEAI calorific values and is before stove efficiency: a stove at 75% efficiency turns each kWh of fuel into 0.75 kWh of heat. Older listings are marked after 30 hours.</p>
+      <noscript>Enable JavaScript to view the price table.</noscript>
+    </section>
+    <section class="panel index-panel" aria-labelledby="benchmark-title">
+      <h2 id="benchmark-title">National benchmarks</h2>
+      <p>SEAI domestic fuel comparison, <time datetime="2026-10-01">1 October 2026</time>, including VAT.</p>
+      <div class="metrics">
+        <div><span>Wood briquettes</span><strong>18.7c/kWh</strong><small>€0.90/kg · 4.8 kWh/kg</small></div>
+        <div><span>Kiln-dried hardwood, small bag</span><strong>16.7c/kWh</strong><small>€0.69/kg · 4.16 kWh/kg at 20% moisture</small></div>
+        <div><span>Kiln-dried hardwood, full pallet delivered</span><strong>14.4c/kWh</strong><small>€0.60/kg · 4.16 kWh/kg</small></div>
+      </div>
+      <p>For comparison, kerosene at SEAI's typical discounted price works out at 15.8c/kWh.</p>
+      <p><a href="https://www.seai.ie/sites/default/files/publications/Domestic-Fuel-Cost-Comparison.pdf">SEAI domestic fuel comparison ↗</a></p>
+    </section>
+    <section class="panel index-panel" aria-labelledby="notes-title">
+      <h2 id="notes-title">Good to know</h2>
+      <ul>
+        <li><strong>Peat briquettes are running out.</strong> Bord na Móna stopped peat production in 2023, so only remaining stock is on sale and SEAI no longer publishes a peat benchmark. Cost per kWh uses SEAI's last figure of 67 kWh per 12.5 kg bale.</li>
+        <li><strong>Firewood must be dry.</strong> From 1 September 2026, the moisture limit for wood logs and other 100% wood fuels sold in Ireland drops from 25% to 20%. Kiln-dried logs are usually well under this. Wetter wood gives less heat and more smoke.</li>
+        <li><strong>Turf isn't listed.</strong> Under the solid fuel regulations, turf can't be sold online or in shops, so there are no legitimate online prices to show.</li>
+      </ul>
+    </section>
+  </main>
+  <script src="solid-fuel-prices.js" defer></script>
+</body>
+</html>
