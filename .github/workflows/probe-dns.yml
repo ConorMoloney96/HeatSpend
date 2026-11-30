@@ -1,0 +1,17 @@
+name: DNS check (temporary)
+on:
+  push:
+    branches: [probe/dns]
+permissions:
+  contents: read
+jobs:
+  dns:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for d in heatspend.ie www.heatspend.ie; do
+            for t in NS SOA A AAAA CNAME MX TXT; do echo "DNS $d $t: $(dig +short $d $t | tr '\n' ' ')"; done
+          done
+          echo "WHOIS-NS: $(whois heatspend.ie 2>/dev/null | grep -i -E 'nserver|name server|registrar' | tr '\n' ' ' | head -c 600)"
+          echo "HTTP: $(curl -sS -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 15 http://heatspend.ie/ 2>&1)"
+          echo "BODY: $(curl -sS --max-time 15 http://heatspend.ie/ 2>&1 | tr -s ' \n' ' ' | head -c 400)"
