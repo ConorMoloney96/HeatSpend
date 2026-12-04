@@ -4,16 +4,16 @@
     "area": "Selected towns in Meath",
     "source": "https://bectiveoil.ie/",
     "litres": 300,
-    "total": 425.0,
-    "checked": "2026-12-03T09:12:58+00:00"
+    "total": 410.0,
+    "checked": "2026-12-04T16:06:24+00:00"
   },
   {
     "provider": "Bective Oil",
     "area": "Selected towns in Meath",
     "source": "https://bectiveoil.ie/",
     "litres": 500,
-    "total": 685.0,
-    "checked": "2026-12-03T09:12:58+00:00"
+    "total": 670.0,
+    "checked": "2026-12-04T16:06:24+00:00"
   },
   {
     "provider": "Bective Oil",
@@ -21,7 +21,7 @@
     "source": "https://bectiveoil.ie/",
     "litres": 1000,
     "total": 1320.0,
-    "checked": "2026-12-03T09:12:58+00:00"
+    "checked": "2026-12-04T16:06:24+00:00"
   },
   {
     "provider": "Coyle Fuels",
@@ -29,7 +29,7 @@
     "source": "https://coylefuels.com/",
     "litres": 300,
     "total": 430.0,
-    "checked": "2026-12-03T09:12:58+00:00"
+    "checked": "2026-12-04T16:06:24+00:00"
   },
   {
     "provider": "Coyle Fuels",
@@ -37,7 +37,7 @@
     "source": "https://coylefuels.com/",
     "litres": 500,
     "total": 685.0,
-    "checked": "2026-12-03T09:12:58+00:00"
+    "checked": "2026-12-04T16:06:24+00:00"
   },
   {
     "provider": "Coyle Fuels",
@@ -45,7 +45,7 @@
     "source": "https://coylefuels.com/",
     "litres": 1000,
     "total": 1300.0,
-    "checked": "2026-12-03T09:12:58+00:00"
+    "checked": "2026-12-04T16:06:24+00:00"
   },
   {
     "provider": "Cosyhome Fuels",
@@ -53,7 +53,7 @@
     "source": "https://cosyhomefuels.com/",
     "litres": 300,
     "total": 426.0,
-    "checked": "2026-12-03T09:12:59+00:00"
+    "checked": "2026-12-04T16:06:25+00:00"
   },
   {
     "provider": "Cosyhome Fuels",
@@ -61,31 +61,31 @@
     "source": "https://cosyhomefuels.com/",
     "litres": 1000,
     "total": 1310.0,
-    "checked": "2026-12-03T09:12:59+00:00"
+    "checked": "2026-12-04T16:06:25+00:00"
   },
   {
     "provider": "Dublin Oil",
     "area": "County Dublin",
     "source": "https://dublinoil.ie/",
     "litres": 300,
-    "total": 445.0,
-    "checked": "2026-12-03T09:13:00+00:00"
+    "total": 430.0,
+    "checked": "2026-12-04T16:06:27+00:00"
   },
   {
     "provider": "Dublin Oil",
     "area": "County Dublin",
     "source": "https://dublinoil.ie/",
     "litres": 500,
-    "total": 695.0,
-    "checked": "2026-12-03T09:13:00+00:00"
+    "total": 685.0,
+    "checked": "2026-12-04T16:06:27+00:00"
   },
   {
     "provider": "Dublin Oil",
     "area": "County Dublin",
     "source": "https://dublinoil.ie/",
     "litres": 1000,
-    "total": 1345.0,
-    "checked": "2026-12-03T09:13:00+00:00"
+    "total": 1330.0,
+    "checked": "2026-12-04T16:06:27+00:00"
   },
   {
     "provider": "Duffy Oils",
@@ -93,7 +93,7 @@
     "source": "https://duffyoils.ie/",
     "litres": 300,
     "total": 440.0,
-    "checked": "2026-12-03T09:13:01+00:00"
+    "checked": "2026-12-04T16:06:28+00:00"
   },
   {
     "provider": "Duffy Oils",
@@ -101,7 +101,7 @@
     "source": "https://duffyoils.ie/",
     "litres": 500,
     "total": 700.0,
-    "checked": "2026-12-03T09:13:01+00:00"
+    "checked": "2026-12-04T16:06:28+00:00"
   },
   {
     "provider": "Duffy Oils",
@@ -109,7 +109,7 @@
     "source": "https://duffyoils.ie/",
     "litres": 1000,
     "total": 1350.0,
-    "checked": "2026-12-03T09:13:01+00:00"
+    "checked": "2026-12-04T16:06:28+00:00"
   },
   {
     "provider": "KFS Oils",
@@ -117,7 +117,7 @@
     "source": "https://www.kfsoils.ie/all-products/",
     "litres": 300,
     "total": 414.0,
-    "checked": "2026-12-03T09:13:02+00:00"
+    "checked": "2026-12-04T16:06:29+00:00"
   },
   {
     "provider": "KFS Oils",
@@ -125,7 +125,7 @@
     "source": "https://www.kfsoils.ie/all-products/",
     "litres": 500,
     "total": 679.0,
-    "checked": "2026-12-03T09:13:02+00:00"
+    "checked": "2026-12-04T16:06:29+00:00"
   },
   {
     "provider": "KFS Oils",
@@ -133,7 +133,7 @@
     "source": "https://www.kfsoils.ie/all-products/",
     "litres": 1000,
     "total": 1314.0,
-    "checked": "2026-12-03T09:13:02+00:00"
+    "checked": "2026-12-04T16:06:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -141,7 +141,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/tipperary/",
     "litres": 300,
     "total": 423.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -149,7 +149,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/tipperary/",
     "litres": 500,
     "total": 687.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -157,7 +157,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/tipperary/",
     "litres": 1000,
     "total": 1348.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -165,47 +165,47 @@
     "source": "https://www.mroil.ie/product-category/oil-products/kildare/",
     "litres": 300,
     "total": 411.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
     "area": "Castledermot, Kilkea and Maganey, Co. Kildare",
     "source": "https://www.mroil.ie/product-category/oil-products/kildare/",
     "litres": 500,
-    "total": 677.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "total": 674.0,
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
     "area": "Castledermot, Kilkea and Maganey, Co. Kildare",
     "source": "https://www.mroil.ie/product-category/oil-products/kildare/",
     "litres": 1000,
-    "total": 1312.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "total": 1309.0,
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
     "area": "County Carlow",
     "source": "https://www.mroil.ie/product-category/oil-products/carlow/",
     "litres": 300,
-    "total": 418.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "total": 416.0,
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
     "area": "County Carlow",
     "source": "https://www.mroil.ie/product-category/oil-products/carlow/",
     "litres": 500,
-    "total": 678.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "total": 676.0,
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
     "area": "County Carlow",
     "source": "https://www.mroil.ie/product-category/oil-products/carlow/",
     "litres": 1000,
-    "total": 1338.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "total": 1336.0,
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -213,7 +213,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/kilkenny/",
     "litres": 300,
     "total": 429.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -221,7 +221,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/kilkenny/",
     "litres": 500,
     "total": 689.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -229,7 +229,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/kilkenny/",
     "litres": 1000,
     "total": 1349.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -237,7 +237,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/waterford/",
     "litres": 300,
     "total": 425.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -245,7 +245,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/waterford/",
     "litres": 500,
     "total": 680.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -253,31 +253,31 @@
     "source": "https://www.mroil.ie/product-category/oil-products/waterford/",
     "litres": 1000,
     "total": 1340.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
     "area": "County Wexford",
     "source": "https://www.mroil.ie/product-category/oil-products/wexford/",
     "litres": 300,
-    "total": 403.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "total": 400.0,
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
     "area": "County Wexford",
     "source": "https://www.mroil.ie/product-category/oil-products/wexford/",
     "litres": 500,
-    "total": 668.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "total": 665.0,
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
     "area": "County Wexford",
     "source": "https://www.mroil.ie/product-category/oil-products/wexford/",
     "litres": 1000,
-    "total": 1294.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "total": 1290.0,
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -285,7 +285,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/laois/",
     "litres": 300,
     "total": 423.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -293,7 +293,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/laois/",
     "litres": 500,
     "total": 686.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -301,6 +301,6 @@
     "source": "https://www.mroil.ie/product-category/oil-products/laois/",
     "litres": 1000,
     "total": 1345.0,
-    "checked": "2026-12-03T09:13:10+00:00"
+    "checked": "2026-12-04T16:06:40+00:00"
   }
 ]
