@@ -4,24 +4,24 @@
     "area": "Selected towns in Meath",
     "source": "https://bectiveoil.ie/",
     "litres": 300,
-    "total": 370.0,
-    "checked": "2026-12-17T14:29:06+00:00"
+    "total": 365.0,
+    "checked": "2026-12-18T14:04:14+00:00"
   },
   {
     "provider": "Bective Oil",
     "area": "Selected towns in Meath",
     "source": "https://bectiveoil.ie/",
     "litres": 500,
-    "total": 638.0,
-    "checked": "2026-12-17T14:29:06+00:00"
+    "total": 625.0,
+    "checked": "2026-12-18T14:04:14+00:00"
   },
   {
     "provider": "Bective Oil",
     "area": "Selected towns in Meath",
     "source": "https://bectiveoil.ie/",
     "litres": 1000,
-    "total": 1240.0,
-    "checked": "2026-12-17T14:29:06+00:00"
+    "total": 1210.0,
+    "checked": "2026-12-18T14:04:14+00:00"
   },
   {
     "provider": "Coyle Fuels",
@@ -29,7 +29,7 @@
     "source": "https://coylefuels.com/",
     "litres": 300,
     "total": 400.0,
-    "checked": "2026-12-16T18:07:26+00:00"
+    "checked": "2026-12-18T14:04:15+00:00"
   },
   {
     "provider": "Coyle Fuels",
@@ -37,7 +37,7 @@
     "source": "https://coylefuels.com/",
     "litres": 500,
     "total": 620.0,
-    "checked": "2026-12-16T18:07:26+00:00"
+    "checked": "2026-12-18T14:04:15+00:00"
   },
   {
     "provider": "Coyle Fuels",
@@ -45,23 +45,23 @@
     "source": "https://coylefuels.com/",
     "litres": 1000,
     "total": 1200.0,
-    "checked": "2026-12-16T18:07:26+00:00"
+    "checked": "2026-12-18T14:04:15+00:00"
   },
   {
     "provider": "Cosyhome Fuels",
     "area": "County Donegal",
     "source": "https://cosyhomefuels.com/",
     "litres": 300,
-    "total": 380.0,
-    "checked": "2026-12-17T14:29:07+00:00"
+    "total": 395.0,
+    "checked": "2026-12-18T14:04:16+00:00"
   },
   {
     "provider": "Cosyhome Fuels",
     "area": "County Donegal",
     "source": "https://cosyhomefuels.com/",
     "litres": 1000,
-    "total": 1180.0,
-    "checked": "2026-12-17T14:29:07+00:00"
+    "total": 1240.0,
+    "checked": "2026-12-18T14:04:16+00:00"
   },
   {
     "provider": "Dublin Oil",
@@ -93,7 +93,7 @@
     "source": "https://duffyoils.ie/",
     "litres": 300,
     "total": 415.0,
-    "checked": "2026-12-17T14:29:09+00:00"
+    "checked": "2026-12-18T14:04:18+00:00"
   },
   {
     "provider": "Duffy Oils",
@@ -101,7 +101,7 @@
     "source": "https://duffyoils.ie/",
     "litres": 500,
     "total": 665.0,
-    "checked": "2026-12-17T14:29:09+00:00"
+    "checked": "2026-12-18T14:04:18+00:00"
   },
   {
     "provider": "Duffy Oils",
@@ -109,7 +109,7 @@
     "source": "https://duffyoils.ie/",
     "litres": 1000,
     "total": 1295.0,
-    "checked": "2026-12-17T14:29:09+00:00"
+    "checked": "2026-12-18T14:04:18+00:00"
   },
   {
     "provider": "KFS Oils",
@@ -117,7 +117,7 @@
     "source": "https://www.kfsoils.ie/all-products/",
     "litres": 300,
     "total": 367.0,
-    "checked": "2026-12-17T14:29:10+00:00"
+    "checked": "2026-12-18T14:04:19+00:00"
   },
   {
     "provider": "KFS Oils",
@@ -125,7 +125,7 @@
     "source": "https://www.kfsoils.ie/all-products/",
     "litres": 500,
     "total": 628.0,
-    "checked": "2026-12-17T14:29:10+00:00"
+    "checked": "2026-12-18T14:04:19+00:00"
   },
   {
     "provider": "KFS Oils",
@@ -133,7 +133,7 @@
     "source": "https://www.kfsoils.ie/all-products/",
     "litres": 1000,
     "total": 1250.0,
-    "checked": "2026-12-17T14:29:10+00:00"
+    "checked": "2026-12-18T14:04:19+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -141,7 +141,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/tipperary/",
     "litres": 300,
     "total": 389.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -149,7 +149,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/tipperary/",
     "litres": 500,
     "total": 630.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -157,7 +157,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/tipperary/",
     "litres": 1000,
     "total": 1240.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -165,7 +165,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/kildare/",
     "litres": 300,
     "total": 380.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -173,7 +173,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/kildare/",
     "litres": 500,
     "total": 619.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -181,7 +181,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/kildare/",
     "litres": 1000,
     "total": 1207.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -189,7 +189,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/carlow/",
     "litres": 300,
     "total": 389.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -197,7 +197,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/carlow/",
     "litres": 500,
     "total": 639.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -205,7 +205,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/carlow/",
     "litres": 1000,
     "total": 1249.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -213,7 +213,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/kilkenny/",
     "litres": 300,
     "total": 389.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -221,7 +221,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/kilkenny/",
     "litres": 500,
     "total": 639.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -229,7 +229,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/kilkenny/",
     "litres": 1000,
     "total": 1249.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -237,7 +237,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/waterford/",
     "litres": 300,
     "total": 389.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -245,7 +245,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/waterford/",
     "litres": 500,
     "total": 630.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -253,7 +253,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/waterford/",
     "litres": 1000,
     "total": 1240.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -261,7 +261,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/wexford/",
     "litres": 300,
     "total": 380.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -269,7 +269,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/wexford/",
     "litres": 500,
     "total": 624.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -277,7 +277,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/wexford/",
     "litres": 1000,
     "total": 1246.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -285,7 +285,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/laois/",
     "litres": 300,
     "total": 385.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -293,7 +293,7 @@
     "source": "https://www.mroil.ie/product-category/oil-products/laois/",
     "litres": 500,
     "total": 632.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   },
   {
     "provider": "Mr Oil",
@@ -301,6 +301,6 @@
     "source": "https://www.mroil.ie/product-category/oil-products/laois/",
     "litres": 1000,
     "total": 1240.0,
-    "checked": "2026-12-17T14:29:20+00:00"
+    "checked": "2026-12-18T14:04:29+00:00"
   }
 ]
